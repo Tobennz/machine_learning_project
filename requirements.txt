@@ -1,0 +1,34 @@
+# =====================================================================
+# Urban Morphology Classification - Python dependencies
+# CSC 4850/6850 Final Project
+#
+# Install with:
+#     pip install -r requirements.txt
+#
+# Python 3.10+ recommended.
+# If torch/torchvision fail to install, install them first from
+# https://pytorch.org/get-started/locally/  then re-run this file.
+# =====================================================================
+
+# Core deep-learning stack (transfer-learned ResNet-18, ResNet-50, ViT-B/16)
+torch>=2.0
+torchvision>=0.15
+
+# Metrics, classification reports, confusion matrices
+scikit-learn>=1.3
+numpy>=1.24
+
+# Plots used in the training and evaluation notebooks
+matplotlib>=3.7
+seaborn>=0.12
+
+# Image and GeoTIFF raster handling
+Pillow>=10.0
+rasterio>=1.3
+
+# Used in the ViT notebook to download pretrained weights through corporate TLS
+certifi>=2023.7
+
+# Notebook environment (training + evaluation are .ipynb files)
+jupyter>=1.0
+ipykernel>=6.25
